@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trust Earn</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#f2f5fa;
+ font-family:Arial,sans-serif;
+ color:#172033;
+}
+header{
+ background:#155eef;
+ color:white;
+ padding:22px;
+ text-align:center;
+ border-radius:0 0 22px 22px;
+}
+.balance{
+ background:white;
+ margin:20px;
+ padding:25px;
+ text-align:center;
+ border-radius:15px;
+ box-shadow:0 3px 12px #ddd;
+}
+.balance h1{color:#155eef;margin:10px}
+.card{
+ background:white;
+ margin:15px 20px;
+ padding:20px;
+ border-radius:14px;
+ box-shadow:0 3px 10px #ddd;
+}
+button{
+ background:#155eef;
+ color:white;
+ border:0;
+ padding:13px;
+ width:100%;
+ border-radius:9px;
+ font-size:16px;
+ cursor:pointer;
+}
+button:disabled{opacity:.6}
+nav{
+ position:fixed;
+ bottom:0;
+ left:0;
+ width:100%;
+ background:white;
+ padding:15px;
+ text-align:center;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h2>Trust Earn</h2>
+<p>Watch Ads & Earn Rewards</p>
+</header>
+
+<div class="balance">
+<p>Your Balance</p>
+<h1 id="balance">0 Coins</h1>
+<p>Welcome to Trust Earn</p>
+</div>
+
+<div class="card">
+<h3>🎬 Watch Advertisement</h3>
+<p>Watch a complete video advertisement to earn rewards.</p>
+<button onclick="watchAd()">Watch Ad</button>
+</div>
+
+<div class="card">
+<h3>💰 Withdraw</h3>
+<p>Your coins: <span id="coins">0</span></p>
+<button onclick="alert('Withdrawal system coming soon')">
+Withdraw Money
+</button>
+</div>
+
+<div class="card">
+<h3>📋 Account</h3>
+<p>Trust Earn Rewards Dashboard</p>
+</div>
+
+<nav>🏠 Home | 🎬 Ads | 💰 Withdraw</nav>
+
+<script>
+let balance = 0;
+
+function watchAd(){
+ alert("Advertisement system will be connected later.");
+}
+
+document.getElementById("balance").innerText =
+balance + " Coins";
+
+document.getElementById("coins").innerText = balance;
+</script>
+
+</body>
+</html>
